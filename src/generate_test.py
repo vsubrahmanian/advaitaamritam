@@ -1,6 +1,51 @@
 import os
 from dotenv import load_dotenv
 from google import genai
+from pydantic import BaseModel, Field
+
+class JewelCopy(BaseModel):
+    title: str = Field(description="A short, contemplative title")
+    reflection: str = Field(description="Two to four contemplative sentences")
+    contemplation: str = Field(description="One question for quiet reflection")
+    image_prompt: str = Field(description="A detailed vertical 4:5 fine-art image prompt")
+
+source_packet = """
+Original:
+सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् ।
+असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥
+
+Transliteration:
+sarvendriya-guṇābhāsaṁ sarvendriya-vivarjitam |
+asaktaṁ sarvabhṛc-caiva nirguṇaṁ guṇa-bhoktṛ ca ||
+
+Translation:
+Shining through the functions of all the senses, yet completely devoid
+of all senses; unattached, yet sustaining everything; free from the
+qualities of nature, yet the experiencer of all qualities.
+
+Author / Speaker:
+Bhagavān Śrī Kṛṣṇa, speaking to Arjuna
+
+Source:
+Bhagavad Gītā
+
+Source reference:
+Chapter 13, Verse 15 (your sample notes that some recensions number it 13.14)
+
+Theme:
+Witness consciousness and the nature of Brahman
+"""
+
+input=f"""
+Create a Daily Jewel title, reflection, contemplation, and image prompt
+based only on the source material below.
+
+Do not change or add to the original text, translation, author, source,
+reference, or theme. Do not claim that you verified them.
+
+SOURCE MATERIAL:
+{source_packet}
+"""
 
 # Load environment variables from the .env file
 load_dotenv()
@@ -11,13 +56,19 @@ client = genai.Client()
 # Test the setup with a basic call
 interaction = client.interactions.create(
     model="gemini-3.5-flash-lite",
-    input="How does AI work?",
+    input=input,
     generation_config={
         "thinking_level": "low"
-    }
+    },
+    response_format={
+        "type": "text",
+        "mime_type": "application/json",
+        "schema": JewelCopy.model_json_schema(),
+    },
 )
 # Printing response for verification
-print(interaction.output_text)
+jewel = JewelCopy.model_validate_json(interaction.output_text)
+print(jewel.model_dump_json(indent=2))
 
 # ----------------
 # SAMPLE OUTPUT
