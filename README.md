@@ -83,11 +83,13 @@ Run the SQL files in `supabase/migrations/` in order, in the Supabase SQL Editor
 ### 5. Run
 
 ```bash
-python src/generate_test.py
+python src/generate_jewel.py
 ```
-
-Generates the reflection, contemplation and image prompt for a fixed sample verse and prints validated JSON.
-(`src/generate_jewel.py` — the full Jewel generator — is being built in M1.3.)
+or
+```bash
+.venv/bin/python src/generate_jewel.py
+```
+Generates the reflection, contemplation and image prompt and prints validated JSON.
 
 ### Updating dependencies
 

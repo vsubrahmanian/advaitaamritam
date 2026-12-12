@@ -11,6 +11,7 @@ authentic Advaita source.
 
 ## Requirements
 
+- The title names what this verse says, in its own imagery. Never reuse the theme's name as the title.
 - Use authentic Sanskrit verses.
 - Use authoritative direct quotes.
 - Never invent quotations.
