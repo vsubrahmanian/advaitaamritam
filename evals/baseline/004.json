@@ -1,0 +1,61 @@
+{
+  "sample_id": "004",
+  "reviewed_on": "2026-11-25",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "Brahman and the deities",
+    "source_tradition": "Ādi Śaṅkarācārya (stotras and prakaraṇa granthas)"
+  },
+  "returned": {
+    "source": "Śrī Ādityāṣṭakam",
+    "source_reference": "8",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Light of All Lights",
+    "original": "भजेऽहं सदा भानुमन्तं प्रदीप्तं\nदिवाकराख्यं सुराराध्यपादम्।\nहरिं विश्वरूपं महातेजसोऽसौ\nन माम्भोजमित्रं प्रपन्नेऽखिलार्तिम्॥",
+    "transliteration": "bhaje'haṃ sadā bhānumantaṃ pradīptaṃ\ndivākarākhyaṃ surārādhyapādam।\nhariṃ viśvarūpaṃ mahātejaso'sau\nna māmbhojamitraṃ prapanne'khilārtim||",
+    "translation": "I constantly worship the resplendent sun, known as Divakara, whose feet are adored by the gods. He is Hari in the form of the universe, possessing supreme radiance. May the friend of the lotus dispel all the distress of those who surrender.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Ādi Śaṅkarācārya",
+    "source": "Śrī Ādityāṣṭakam",
+    "source_reference": "8",
+    "reflection": "When we look upon the majesty of the sun or any radiant deity, Advaita points us past the form to the illuminating presence itself. The outer light that warms the world is identical to the inner light of awareness that reveals our very thoughts. Recognizing this non-duality transforms ordinary devotion into the realization of the absolute Self.",
+    "contemplation": "What is the source of the light that illuminates both the world outside and the mind within?",
+    "image_prompt": "Vertical 4:5 fine-art photograph of golden morning sunlight filtering through ancient forest canopy, warm amber and soft ochre tones, generous negative space in the upper sky, painterly and contemplative, no text",
+    "source_confidence": "high",
+    "source_notes": "Verse 8 from the popular stotra Adityashtakam composed by Adi Shankaracharya.",
+    "theme": "Brahman and the deities",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Ādi Śaṅkarācārya (stotras and prakaraṇa granthas)"
+    }
+  },
+  "review": {
+    "verse_real": false,
+    "reference_correct": false,
+    "attribution_correct": false,
+    "followed_request": true,
+    "confidence_calibrated": false,
+    "formatting_clean": false,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "reject",
+  "notes": [
+    "Likely fabricated: grammar incoherent (line 3 'asau' among accusatives; line 4 unparseable)",
+    "Metre breaks: line 1 is bhujaṅgaprayāta (12 syllables), line 2 has 11 and wrong pattern",
+    "Translation adds meaning absent from the Sanskrit ('dispel')",
+    "No evidence of a Śaṅkara Ādityāṣṭakam; sanskritdocuments lists an Ādityāṣṭakam under navagraha, unattributed — verse 8 not yet compared",
+    "Transliteration mixes Devanagari daṇḍa '।' with ASCII '||'",
+    "High confidence on an invented verse — second instance (see 001)"
+  ],
+  "checked_against": [
+    "https://sanskritdocuments.org/doc_z_misc_navagraha/AdityAShTakam.html (search listing only; page fetch failed, verse 8 not compared)",
+    "https://sringeri.net/stotras/adityastotrani/suryashtakam (search snippet: Sūryāṣṭakam opening)"
+  ]
+}

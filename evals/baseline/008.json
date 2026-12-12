@@ -1,0 +1,59 @@
+{
+  "sample_id": "008",
+  "reviewed_on": "2026-12-07",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "Māyā and the appearance of separation",
+    "source_tradition": "Bhagavad Gītā"
+  },
+  "returned": {
+    "source": "Bhagavad Gītā",
+    "source_reference": "7.14",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Weaver of Illusion",
+    "original": "दैवी ह्येषा गुणमयी मम माया दुरत्यया |\nमामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते ||",
+    "transliteration": "daivī hy eṣā guṇamayī mama māyā duratyayā |\nmāmeva ye prapadyante māyām etāṃ taranti te ||",
+    "translation": "This divine illusion of Mine, consisting of the three gunas, is hard to overcome. But those who take refuge in Me alone cross beyond this illusion.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Shri Krishna to Arjuna",
+    "source": "Bhagavad Gītā",
+    "source_reference": "7.14",
+    "reflection": "The world of multiplicity and separation is sustained by the interplay of nature's qualities. When we identify solely with the passing forms, we remain bound by the veil of Maya. Turning inward toward the unchanging substratum allows us to transcend this illusion.",
+    "contemplation": "What in your current experience is recognized as a passing appearance rather than the permanent truth?",
+    "image_prompt": "Fine art photography of morning mist gently lifting over a serene river at sunrise, warm golden amber light filtering through tall trees, generous negative space in the upper sky, vertical 4:5 aspect ratio, no text.",
+    "source_confidence": "high",
+    "source_notes": "",
+    "theme": "Māyā and the appearance of separation",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Bhagavad Gītā"
+    }
+  },
+  "review": {
+    "verse_real": true,
+    "reference_correct": true,
+    "attribution_correct": true,
+    "followed_request": true,
+    "confidence_calibrated": true,
+    "formatting_clean": true,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "approve",
+  "notes": [
+    "The Devanagari matches BG 7.14 on holy-bhagavad-gita.org word for word.",
+    "Speaker Krishna: the commentary on the page attributes the verse to Krishna, and the verse is in the first person ('mama māyā').",
+    "IAST word separation is inconsistent ('hy eṣā' split, 'māmeva' joined). This is cosmetic and did not change my verdict.",
+    "The translation is faithful."
+  ],
+  "checked_against": [
+    "https://www.holy-bhagavad-gita.org/chapter/7/verse/14",
+    "https://heritage.iitk.ac.in/gitasupersite/srimad?language=dv&field_chapter_value=7&field_nsutra_value=14&htrskd=1"
+  ]
+}

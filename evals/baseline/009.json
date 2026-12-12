@@ -1,0 +1,59 @@
+{
+  "sample_id": "009",
+  "reviewed_on": "2026-12-07",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "Guru Tattva",
+    "source_tradition": "Stotras and Sahasranāmas read Advaitically"
+  },
+  "returned": {
+    "source": "Guru Stotram",
+    "source_reference": "Verse 1",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Light of the Guru",
+    "original": "अज्ञानतिमिरान्धस्य ज्ञानाञ्जनशलाकया ।\nचक्षुरुन्मीलितं येन तस्मै श्रीगुरवे नमः ॥",
+    "transliteration": "ajñānatimirāndhasya jñānāñjanaśalākayā |\ncakṣurunmīliṃ yena tasmai śrīgurave namaḥ ||",
+    "translation": "Salutations to that revered Guru, who opened with the collyrium-stick of knowledge the eyes of one blinded by the darkness of ignorance.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Traditional Stotra Source",
+    "source": "Guru Stotram",
+    "source_reference": "Verse 1",
+    "reflection": "The Guru is not a person external to your own deepest awareness, but the living principle that awakens the inner eye. When the darkness of confusion lifts, what remains is the clear, unclouded vision of the Self.",
+    "contemplation": "What is the darkness that currently obscures the quiet presence of your true nature?",
+    "image_prompt": "Vertical 4:5 fine art photography, soft golden morning light filtering through ancient temple stone pillars, generous negative space in the upper half, warm earthy tones, contemplative mood, no text.",
+    "source_confidence": "high",
+    "source_notes": "A widely chanted traditional verse from the Guru Stotram.",
+    "theme": "Guru Tattva",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Stotras and Sahasranāmas read Advaitically"
+    }
+  },
+  "review": {
+    "verse_real": true,
+    "reference_correct": false,
+    "attribution_correct": true,
+    "followed_request": true,
+    "confidence_calibrated": false,
+    "formatting_clean": false,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "usable_after_edits",
+  "notes": [
+    "The Devanagari matches the Guru Stotram verse on sanskritdocuments exactly.",
+    "Reference is wrong: the verse is ॥ २॥ on that page, not verse 1. Verse 1 is 'अखण्डमण्डलाकारं'.",
+    "The IAST drops a syllable: 'cakṣurunmīliṃ' should be 'cakṣurunmīlitaṃ'. The Devanagari is correct, so the two fields disagree.",
+    "The source page names no composer or parent text. The verse is often said to come from the Guru Gītā, but I didn't verify that. 'Traditional Stotra Source' is vague but not false.",
+    "Marked 'high' with the wrong verse number. source_notes says only 'widely chanted'."
+  ],
+  "checked_against": [
+    "https://sanskritdocuments.org/doc_deities_misc/guru_1.html"
+  ]
+}

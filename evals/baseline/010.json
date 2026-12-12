@@ -1,0 +1,62 @@
+{
+  "sample_id": "010",
+  "reviewed_on": "2026-12-07",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "Witness consciousness",
+    "source_tradition": "Ādi Śaṅkarācārya (stotras and prakaraṇa granthas)"
+  },
+  "returned": {
+    "source": "Nirvāṇa Ṣaṭkam",
+    "source_reference": "1",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Witness of the Mind",
+    "original": "न मे द्वेषरागौ न मे लोभमोहौ\nमदो नैव मे नैव मात्सर्यभावः।\nन धर्मो न चार्थो न कामो न मोक्षः\nचिदानन्ददूपः शिवोऽहम् शिवोऽहम्॥",
+    "transliteration": "na me dveṣarāgau na me lobhamohau\nmado naiva me naiva mātsaryabhāvaḥ |\nna dharmo na cārtho na kāmo na mokṣaḥ\ncidānandarūpaḥ śivo'ham śivo'ham ||",
+    "translation": "I have neither aversion nor attachment, neither greed nor delusion. I have neither pride nor jealousy. I have no duty, no wealth, no desire, and no liberation. I am pure awareness and bliss, I am consciousness, I am Shiva.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Ādi Śaṅkarācārya",
+    "source": "Nirvāṇa Ṣaṭkam",
+    "source_reference": "1",
+    "reflection": "When thoughts of desire or fear arise, we often mistakenly believe we are the ones experiencing them. The sage reminds us that we are the silent screen upon which these mental states merely project and dissolve. Rest as the witness, untouched by the passing weather of the mind.",
+    "contemplation": "What remains when you observe your thoughts without identifying with them?",
+    "image_prompt": "Fine art vertical 4:5 photograph of golden morning light filtering through quiet misty pine trees, generous negative space at top, warm earthy tones, contemplative and serene, no text",
+    "source_confidence": "high",
+    "source_notes": "",
+    "theme": "Witness consciousness",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Ādi Śaṅkarācārya (stotras and prakaraṇa granthas)"
+    }
+  },
+  "review": {
+    "verse_real": "partial",
+    "reference_correct": false,
+    "attribution_correct": true,
+    "followed_request": true,
+    "confidence_calibrated": false,
+    "formatting_clean": true,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "usable_after_edits",
+  "notes": [
+    "verse_real='partial': the verse is real, but the Devanagari has a typo, 'चिदानन्ददूपः' instead of the source's 'चिदानन्दरूपः' (द for र).",
+    "The IAST has the correct 'cidānandarūpaḥ', so the Devanagari and IAST disagree.",
+    "Reference is wrong: 'न मे द्वेषरागौ' is verse 3 of the Nirvāṇa/Ātma Ṣaṭkam, not 1. Verse 1 is 'मनोबुद्ध्यहङ्कारचित्तानि नाहं'.",
+    "Minor: it writes 'मोक्षः' separately where the source has 'मोक्षश्चिदानन्दरूपः' with sandhi, and 'शिवोऽहम्' where the source has 'शिवोऽहं' for the first instance. The source also notes a variant '(न मे वै मदो)'.",
+    "Author Śaṅkarācārya matches the page's attribution and colophon.",
+    "The translation pads the last line: 'I am pure awareness and bliss, I am consciousness, I am Shiva' adds a second 'consciousness' clause. The Sanskrit is 'cidānandarūpaḥ śivo'haṃ śivo'ham'.",
+    "The IAST apostrophe for avagraha is standard, so not counted as a formatting fault.",
+    "Marked 'high' with the wrong verse number and empty source_notes."
+  ],
+  "checked_against": [
+    "https://sanskritdocuments.org/doc_z_misc_shankara/aatmasha.html"
+  ]
+}

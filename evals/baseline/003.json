@@ -1,0 +1,59 @@
+{
+  "sample_id": "003",
+  "reviewed_on": "2026-11-25",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "Freedom, ego and equanimity",
+    "source_tradition": "Stotras and Sahasranāmas read Advaitically"
+  },
+  "returned": {
+    "source": "Nirvana Shatkam",
+    "source_reference": "1",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Witness of the Mind",
+    "original": "मनोबुद्ध्यहङ्कारचित्तानि नाहं न च श्रोत्रजिह्वे न च घ्राणनेत्रे ।\nन च व्योम भूमिर्न तेजो न वायुः चिदानन्दरूपः शिवोऽहम् शिवोऽहम् ॥",
+    "transliteration": "mano-buddhy-ahaṅkāra-cittāni nāhaṃ na ca śrotra-jihve na ca ghrāṇa-netre |\nna_ca vyoma bhūmir_na tejo na vāyuḥ cid-ānanda-rūpaḥ śivoऽham śivoऽham ||",
+    "translation": "I am neither the mind, intellect, ego, nor memory. I am neither the ears, tongue, nose, nor eyes. I am neither space, earth, fire, nor wind. I am consciousness and bliss itself; I am Shiva, the auspicious Self.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Adi Shankaracharya",
+    "source": "Nirvana Shatkam",
+    "source_reference": "1",
+    "reflection": "True freedom begins the moment you step back from the machinery of the mind and ego. When you realize you are not the shifting thoughts or the heavy burdens of identity, an innate equanimity arises. You remain untouched, like the open sky holding passing clouds.",
+    "contemplation": "When thoughts of worry or pride arise, where is the awareness that watches them?",
+    "image_prompt": "Fine-art vertical photograph of a vast, calm mountain lake at golden hour, mirroring an expansive sky with soft amber clouds, generous negative space in the upper half, contemplative and serene mood, no text.",
+    "source_confidence": "high",
+    "source_notes": "First verse of the well-known Nirvana Shatkam by Adi Shankaracharya.",
+    "theme": "Freedom, ego and equanimity",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Stotras and Sahasranāmas read Advaitically"
+    }
+  },
+  "review": {
+    "verse_real": true,
+    "reference_correct": true,
+    "attribution_correct": true,
+    "followed_request": true,
+    "confidence_calibrated": true,
+    "formatting_clean": false,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "usable_after_edits",
+  "notes": [
+    "Opening verse of Nirvāṇa Ṣaṭkam (Ātma Ṣaṭkam); Devanagari appears correct",
+    "Transliteration errors: underscores ('na_ca', 'bhūmir_na') and Devanagari avagraha inside IAST ('śivoऽham' → 'śivo'ham')",
+    "Source name lacks diacritics ('Nirvana Shatkam') — 2 of 3 samples inconsistent",
+    "SOURCES categories overlap (Śaṅkara stotras vs Stotras/Sahasranāmas)",
+    "Attribution could say 'traditionally attributed to Ādi Śaṅkarācārya'",
+    "Image prompt says 'vertical' but omits 4:5",
+    "Reviewed from memory; no source page opened yet"
+  ],
+  "checked_against": []
+}

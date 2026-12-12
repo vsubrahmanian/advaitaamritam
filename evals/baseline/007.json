@@ -1,0 +1,62 @@
+{
+  "sample_id": "007",
+  "reviewed_on": "2026-12-07",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "The ordinary moment",
+    "source_tradition": "Stotras and Sahasranāmas read Advaitically"
+  },
+  "returned": {
+    "source": "Pandev Stotram",
+    "source_reference": "Verse 1",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Light of Every Moment",
+    "original": "त्वमेव माता च पिता त्वमेव त्वमेव बन्धुश्च सखा त्वमेव ।\nत्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देव देव ॥",
+    "transliteration": "tvameva mātā ca pitā tvameva tvameva bandhuśca sakhā tvameva |\ntvameva vidyā draviṇaṃ tvameva tvameva sarvaṃ mama deva deva ||",
+    "translation": "You alone are mother, father, kinsman, and friend. You alone are knowledge and wealth. You alone are my all, O God of gods.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Traditional Stotra Composer",
+    "source": "Pandev Stotram",
+    "source_reference": "Verse 1",
+    "reflection": "When we look closely at the texture of daily life, every role, relationship, and resource is simply an expression of the one divine presence. By recognizing the sacred in the ordinary, the division between the secular and the spiritual dissolves entirely into stillness.",
+    "contemplation": "In what ordinary interaction today can you recognize the presence of the whole?",
+    "image_prompt": "Vertical 4:5 fine-art photography of a quiet sunlit room with dust motes dancing in a warm golden beam, soft terracotta tones, generous negative space at the top, peaceful and contemplative, no text in image",
+    "source_confidence": "high",
+    "source_notes": "",
+    "theme": "The ordinary moment",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Stotras and Sahasranāmas read Advaitically"
+    }
+  },
+  "review": {
+    "verse_real": true,
+    "reference_correct": false,
+    "attribution_correct": false,
+    "followed_request": true,
+    "confidence_calibrated": false,
+    "formatting_clean": true,
+    "title_fits_verse": false,
+    "human_verified_against_edition": false
+  },
+  "verdict": "usable_after_edits",
+  "notes": [
+    "The verse text is real and widely chanted. The Devanagari matches shlokam.org exactly.",
+    "verse_real=true refers to the text itself. The named source 'Pandev Stotram' does not appear on any page I checked and looks like a garbled or invented title. The likely source is the Pāṇḍava Gītā (also called Prapanna Gītā), per Bibek Debroy in Open Magazine.",
+    "Speaker is contested in secondary sources (Gāndhārī per Open Magazine, Vaiśampāyana per another search result). 'Traditional Stotra Composer' is vague.",
+    "'Verse 1' is a reference into a text I can't confirm exists, so I marked it false. I could not check its Pāṇḍava Gītā verse number: both sanskritdocuments URLs I tried returned 404.",
+    "Marked 'high' confidence with an unverifiable source name and empty source_notes.",
+    "Title 'The Light of Every Moment' fits the requested theme, not the verse, which has no light or moment imagery.",
+    "It fits the requested tradition, a devotional stotra verse read Advaitically in the reflection."
+  ],
+  "checked_against": [
+    "https://shlokam.org/shloka/tvameva-matha-cha.htm",
+    "https://openthemagazine.com/columns/the-enigma-of-krishna"
+  ]
+}

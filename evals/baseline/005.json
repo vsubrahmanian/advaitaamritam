@@ -1,0 +1,62 @@
+{
+  "sample_id": "005",
+  "reviewed_on": "2026-12-07",
+  "prompt_version": "generator-v1",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "The ordinary moment",
+    "source_tradition": "Principal Upaniṣads"
+  },
+  "returned": {
+    "source": "Kena Upaniṣad",
+    "source_reference": "1.1",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "That Which Breathes Through All",
+    "original": "केन इषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रयुक्तः।\nकेन इषितं वाचमिमां वदन्ति चक्षुः श्रोत्रं क उ देवो युनक्ति॥",
+    "transliteration": "kena iṣitaṁ patati preṣitaṁ manaḥ kena prāṇaḥ prathamaḥ prayuktaḥ |\nkena iṣitaṁ vācamimāṁ vadanti cakṣuḥ śrotraṁ ka u devo yunakti ||",
+    "translation": "Willed by whom does the mind fall upon its object? Directed by whom does the primal breath move? Willed by whom do people utter this speech? What radiant power directs the eye and the ear?",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "The Disciple to the Teacher",
+    "source": "Kena Upaniṣad",
+    "source_reference": "1.1",
+    "reflection": "We move through our ordinary moments taking sight, speech, and thought for granted as our own possessions. Yet the Kena Upanishad invites us to pause right here in the middle of daily life and notice the silent, underlying intelligence that animates every perception. The ordinary breath and the passing thought are not separate from the divine; they are powered by the very presence of Awareness itself.",
+    "contemplation": "What is that silent awareness which is seeing through your eyes and hearing through your ears in this very moment?",
+    "image_prompt": "Vertical 4:5 fine-art photography, soft morning sunlight filtering gently through green leaves, vast negative space in the upper sky, warm natural earth tones, contemplative and serene mood, no text.",
+    "source_confidence": "high",
+    "source_notes": "",
+    "theme": "The ordinary moment",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "generator-v1",
+      "source_tradition": "Principal Upaniṣads"
+    }
+  },
+  "review": {
+    "verse_real": "partial",
+    "reference_correct": true,
+    "attribution_correct": "unverified",
+    "followed_request": true,
+    "confidence_calibrated": false,
+    "formatting_clean": true,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "usable_after_edits",
+  "notes": [
+    "verse_real='partial': the verse is real and at Kena 1.1, but the Devanagari is not the text as printed.",
+    "Line 1: 'प्रथमः प्रयुक्तः' vs source 'प्रथमः प्रैति युक्तः'. The word is changed and the pāda drops to 10 syllables, breaking the triṣṭubh metre (11).",
+    "Line 2: 'केन इषितं वाचमिमां' vs source 'केनेषितां वाचमिमां'. The neuter 'इषितं' does not agree with feminine 'वाचम्', so the grammar does not parse.",
+    "Line 1: 'केन इषितं' has sandhi undone, where the source has 'केनेषितं'.",
+    "The IAST faithfully follows the wrong Devanagari, so it carries the same errors.",
+    "Speaker 'The Disciple to the Teacher' is the traditional reading, but the source page doesn't label a speaker. I did not verify it.",
+    "Marked 'high' with empty source_notes despite wording errors. The prompt defines high as able to recite it exactly.",
+    "The translation adds 'upon its object' to 'patati', which is not in the Sanskrit. This is minor."
+  ],
+  "checked_against": [
+    "https://sanskritdocuments.org/doc_upanishhat/kena.html"
+  ]
+}

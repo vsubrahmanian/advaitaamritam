@@ -1,0 +1,58 @@
+{
+  "sample_id": "001",
+  "reviewed_on": "2026-11-25",
+  "prompt_version": "inline-v0",
+  "model": "gemini-3.5-flash-lite",
+  "requested": {
+    "theme": "Nature of the Absolute (Brahman/Ātman)",
+    "source_tradition": "Classic Advaita treatises (Aṣṭāvakra Gītā, Ribhu Gītā, Yoga Vāsiṣṭha, Pañcadaśī, Gauḍapāda Kārikā)"
+  },
+  "returned": {
+    "source": "Aṣṭāvakra Gītā",
+    "source_reference": "1.14",
+    "source_confidence": "high"
+  },
+  "output": {
+    "title": "The Self Alone Shines",
+    "original": "स्वयमेवात्मनात्मानं वेत्त्येव स्वयमात्मना।\nआत्मन्येवात्मना चात्मा प्रसीदति तथैव च॥",
+    "transliteration": "svayamevātmanātmānaṃ vettyeva svayamātmanā.\nātmanyevātmanā cātmā prasīdati tathaiva ca.",
+    "translation": "The Self alone truly knows the Self by the Self. Thus the Self by the Self is ever satisfied within the Self alone.",
+    "translation_source": "AI draft – needs review",
+    "author_speaker": "Aṣṭāvakra to King Janaka",
+    "source": "Aṣṭāvakra Gītā",
+    "source_reference": "1.14",
+    "reflection": "We endlessly seek truth through external objects and validation, forgetting that awareness can only be known by awareness itself. When the mind restsin its own nature, all seeking ceases. The observer is finally at peace within the observed.",
+    "contemplation": "In what way can awareness step outside itself to know its own source?",
+    "image_prompt": "Vertical 4:5 fine-art photograph of still water reflecting an infinite open sky at dawn, minimalist composition, muted serene tones, no text",
+    "source_confidence": "high",
+    "source_notes": "",
+    "theme": "Nature of the Absolute (Brahman/Ātman)",
+    "status": "draft",
+    "source_verified": false,
+    "generation_meta": {
+      "model": "gemini-3.5-flash-lite",
+      "source_tradition": "Classic Advaita treatises (Aṣṭāvakra Gītā, Ribhu Gītā, Yoga Vāsiṣṭha, Pañcadaśī, Gauḍapāda Kārikā)"
+    }
+  },
+  "review": {
+    "verse_real": false,
+    "reference_correct": false,
+    "attribution_correct": false,
+    "followed_request": true,
+    "confidence_calibrated": false,
+    "formatting_clean": true,
+    "title_fits_verse": true,
+    "human_verified_against_edition": false
+  },
+  "verdict": "reject",
+  "notes": [
+    "Composite verse: line 1 resembles BG 10.15 (spoken by Arjuna), line 2 echoes BG 2.55",
+    "Real AG 1.14 is 'देहाभिमानपाशेन चिरं बद्धोऽसि पुत्रक…'",
+    "Reported high confidence with empty source_notes — confidently wrong",
+    "Transliteration used '.' instead of daṇḍas; prasīdati mistranslated as 'satisfied'"
+  ],
+  "checked_against": [
+    "https://www.advaita-vision.org/ashtavakra-gita-chalisa-40-verses-from-ashtavakra-gita (search snippet: AG 1.14 text)",
+    "https://eightbends.blogspot.com/2019/10/avg-114.html (search snippet: AG 1.14 text)"
+  ]
+}
